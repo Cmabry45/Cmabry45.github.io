@@ -44,12 +44,12 @@ createPlatform(900, 300, 50, 50, "green");
 createPlatform(700, 200, 50, 50, "orange");
 createPlatform(500, 300, 50, 50, "red");
 createPlatform(180, 260, 200, 20, "blue");
-createPlatform(100, 200, 50, 50, "yellow");
+createPlatform(0, 200, 50, 50, "yellow");
 
     // TODO 3 - Create Collectables
 createCollectable("steve", 1300, 50,);
 createCollectable("diamond", 200, 170, 0.5, 0.7);
-createCollectable("steve", 200, 50,);
+createCollectable("steve", 0, 50,);
 createCollectable("steve", 700, 50,);
  createCollectable("diamond", 600, 170, 0.5, 0.7);
  createCollectable("steve", 200, 700,);
